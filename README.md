@@ -1,1 +1,3 @@
-# npmaru-AMS.github.io
+# 자산관리 AMS
+
+늘품마루 자산 바코드 관리 화면입니다.
